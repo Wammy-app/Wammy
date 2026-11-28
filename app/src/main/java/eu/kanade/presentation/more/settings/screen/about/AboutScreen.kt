@@ -377,7 +377,7 @@ object AboutScreen : Screen() {
                     item { pos ->
                         InstagramCardRow(
                             name = "Developer",
-                            username = "kainotch",
+                            username = "n0tchh1",
                             shape = pos.shape,
                             onClick = { uriHandler.openUri("https://instagram.com/n0tchh1") },
                         )
